@@ -1,0 +1,38 @@
+    /* =============== TOP HEADER STYLING =============== */
+.top-header {
+    width: 100%;
+    background-color: #5e1f12; /* Same rich brown as your buttons/nav */
+    color: #fff;
+    padding: 8px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    font-size: 0.95rem;
+    border-bottom: 2px solid #f0eeee;
+}
+
+.top-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-header a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s ease;
+    font-weight: 500;
+}
+
+.top-header a:hover {
+    color: #ffdde1; /* soft pink hover */
+}
+
+header {
+    top: 40px; /* push main header down to make room for top bar */
+}
